@@ -125,7 +125,7 @@ const ScrollCue = ({ className = '', light = false }) => (
 
 const Hero = () => {
   return (
-    <section className="relative h-[100svh] w-full overflow-hidden bg-paper">
+    <section className="relative h-auto w-full overflow-hidden bg-paper lg:h-[100svh]">
       {/* Desktop diagonal */}
       <div className="absolute inset-0 z-0 hidden bg-hero lg:block" aria-hidden="true" />
 
@@ -183,35 +183,17 @@ const Hero = () => {
         IS
       </motion.p>
 
-      {/*
-        Phone + tablet: left half of portrait on the right, copy on the left.
-      */}
-      <div className="relative z-20 h-full lg:hidden">
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1], delay: 0.18 }}
-          className="pointer-events-none absolute inset-y-0 right-0 z-[5] w-[52%] overflow-hidden
-            sm:w-[48%] md:w-[46%]"
-        >
-          <img
-            src={irfan}
-            alt="Irfan Shahzad"
-            className="absolute bottom-0 left-full h-[90%] w-auto max-w-none -translate-x-1/2
-              object-contain object-bottom sm:h-[93%] md:h-[95%]"
-          />
-        </motion.div>
-
+      {/* < lg: copy only — portrait hidden; height follows content (no empty bottom) */}
+      <div className="relative z-20 lg:hidden">
         <div
-          className={`${styles.paddingX} relative z-30 flex h-full w-[58%] flex-col justify-center
-            py-24 pr-3 sm:w-[54%] sm:pr-5 md:w-[52%] md:pr-6`}
+          className={`${styles.paddingX} relative z-30 mx-auto flex max-w-xl flex-col
+            pt-[4.75rem] pb-10 sm:pb-14`}
         >
           <motion.div
             custom={0.05}
             variants={fadeUp}
             initial="hidden"
             animate="show"
-            className="pt-8 sm:pt-0"
           >
             <Eyebrow />
           </motion.div>
@@ -236,8 +218,8 @@ const Hero = () => {
             variants={fadeUp}
             initial="hidden"
             animate="show"
-            className="mt-3.5 max-w-[16.5rem] font-sans text-[0.88rem] leading-relaxed text-muted
-              xs:mt-4 xs:max-w-[18rem] xs:text-[0.95rem] sm:mt-5 sm:max-w-[21rem] sm:text-[1.05rem]"
+            className="mt-3.5 max-w-[20rem] font-sans text-[0.88rem] leading-relaxed text-muted
+              xs:mt-4 xs:max-w-[22rem] xs:text-[0.95rem] sm:mt-5 sm:max-w-[26rem] sm:text-[1.05rem]"
           >
             I build and ship production-ready software across SaaS, fintech, and
             AI — 10+ years turning complex ideas into reliable products.
@@ -252,11 +234,6 @@ const Hero = () => {
           >
             <CTAGroup stack />
           </motion.div>
-        </div>
-
-        {/* Scroll cue hidden on cellphones; visible from sm up */}
-        <div className="absolute bottom-6 left-1/2 z-30 hidden -translate-x-1/2 sm:block">
-          <ScrollCue />
         </div>
       </div>
 
