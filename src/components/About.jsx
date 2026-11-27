@@ -19,12 +19,13 @@ const About = () => {
         variants={fadeIn('', '', 0.1, 0.55)}
         className={`${styles.body} mt-6 max-w-3xl`}
       >
-        I have spent a little over ten years building software, and the last
-        several of those leading teams. These days I am an Engineering Manager
-        at Carbonteq. I care a lot about getting the right people in the room,
-        keeping delivery sane, and not losing touch with the code. Most of the
-        products I have worked on are in SaaS and fintech. Lately I have also
-        been building with LLMs where they actually help.
+        I've spent 10+ years building software, from early-stage products to complex SaaS and fintech platforms. Along the way, I've also spent several years leading engineering teams, shaping architecture, and helping developers deliver better software.
+
+        I'm a hands-on engineer who enjoys solving complex problems and turning ideas into working products. My core experience spans React, Node.js, TypeScript, Ruby on Rails, and scalable backend systems.
+
+        More recently, I've embraced AI-native development, using tools like Claude Code and Cursor as part of my everyday engineering workflow. I've also been exploring practical LLM applications, including RAG systems and AI-powered product experiences.
+
+        I enjoy working at the intersection of software engineering, product thinking, and AI, while staying close to the code and the problems I'm solving.
       </motion.p>
 
       <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 border-t border-line pt-10">

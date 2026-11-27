@@ -38,19 +38,19 @@ export const navLinks = [
 
 const capabilities = [
   {
-    title: 'Leading teams',
+    title: 'Engineering leadership',
     detail:
-      'I hire people carefully, mentor them in public, and keep the team moving when priorities shift.',
+      `I've led engineering teams, mentored developers, and helped turn complex requirements into clear technical plans. I care about good engineering practices, healthy delivery, and building teams that take ownership.`,
   },
   {
     title: 'Building products',
     detail:
-      'I still write and review code. Mostly React, Next.js, TypeScript, Node, and Rails.',
+      `I build end-to-end web applications, from architecture and backend systems to polished user interfaces. My experience spans React, Next.js, TypeScript, Node.js, Ruby on Rails, and PostgreSQL.`,
   },
   {
-    title: 'Working with AI',
+    title: 'AI-native development',
     detail:
-      'I have shipped RAG features with embeddings and citations. Useful ones, not demos for the sake of demos.',
+      `I use Claude Code and Cursor in my daily development workflow. I've built RAG applications with embeddings, retrieval, and source citations, and enjoy finding practical ways to bring LLMs into real products.`,
   },
 ];
 

@@ -4,6 +4,13 @@ import { styles } from '../styles';
 import { navLinks, socials } from '../constants';
 import { close, menu } from '../assets';
 
+const scrollToId = (id) => {
+  const target = document.getElementById(id);
+  if (!target) return;
+  target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  window.history.pushState(null, '', `#${id}`);
+};
+
 const Navbar = () => {
   const [active, setActive] = useState('');
   const [toggle, setToggle] = useState(false);
@@ -19,7 +26,7 @@ const Navbar = () => {
           className="font-display text-ink text-[1.35rem] sm:text-[1.5rem] font-semibold tracking-tight"
           onClick={() => {
             setActive('');
-            window.scrollTo(0, 0);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
           Irfan Shahzad
@@ -34,7 +41,11 @@ const Navbar = () => {
                   active === nav.title ? 'text-accent' : 'text-ink/80'
                 } hover:text-accent transition-colors`}
                 aria-current={active === nav.title ? 'true' : undefined}
-                onClick={() => setActive(nav.title)}
+                onClick={(event) => {
+                  event.preventDefault();
+                  setActive(nav.title);
+                  scrollToId(nav.id);
+                }}
               >
                 {nav.title}
               </a>
@@ -95,9 +106,11 @@ const Navbar = () => {
                     <a
                       href={`#${nav.id}`}
                       className="font-display text-[1.75rem] text-ink hover:text-accent"
-                      onClick={() => {
+                      onClick={(event) => {
+                        event.preventDefault();
                         setToggle(false);
                         setActive(nav.title);
+                        scrollToId(nav.id);
                       }}
                     >
                       {nav.title}
