@@ -23,7 +23,7 @@ export const socials = {
   linkedin: 'https://www.linkedin.com/in/irfanshehzadsandhu/',
   github: 'https://github.com/irfanshehzadsandhu',
   resume:
-    'https://drive.google.com/file/d/1SwtyiECHtZWW2SyVm0PPzZPgwuhhDPtQ/view?usp=sharing',
+    'https://drive.google.com/file/d/1GuCwyHFy7IBGPILYFamUXNNEF2rsZqYc/view?usp=sharing',
   email: 'irfanshehzadsandhu@gmail.com',
 };
 
